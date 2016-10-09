@@ -34,7 +34,7 @@ Note:
 * In default configuration, path is specified  relatively. 
 * Default directory layout is below.
      
-[program root]/
+        (root)/ -------------- program root directory
 
               /errdoc -------- html documents on error
 
