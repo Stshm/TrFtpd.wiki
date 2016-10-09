@@ -32,3 +32,11 @@ Built in admin user/password is [admin/admin] Built in guest user/password is [g
 
 Note:
 * In default configuration, path is specified  relatively. 
+* Default directory layout is below.
+[program root]/errdoc -------- html documents on error
+              /etc    -------- configuration files, key files for TLS, passwd and group files
+              /files/ -------- ftp server root directory
+                    /public -- Default directory for guest user
+                    /users  -- General user home directories. The first is empty.
+              /html   -------- html documents for web admin interface
+              /logs   -------- access log files
