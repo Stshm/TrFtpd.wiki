@@ -5,7 +5,7 @@
 Installed node.js
 
 Note: 
-* It is tested on v6.6.0.
+* It is tested on v6.6, v6.7, v4.6. for v4.x need to use --use_strict option.
 * It is tested on ubuntu 16.04, not tested on other plathome.
 
 ### Install
