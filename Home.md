@@ -33,6 +33,7 @@ Built in admin user/password is [admin/admin] Built in guest user/password is [g
 Note:
 * In default configuration, path is specified  relatively. 
 * In windows if specified absolute path, it dose not work surely.
+* User home directory must be under server root if you use web interface.
 * Default directory layout is below.
      
         (root)/ -------------- program root directory
