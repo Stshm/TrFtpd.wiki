@@ -1,5 +1,3 @@
-## Welcome to the TrFtpd wiki!
-
 ### Requirements
 
 Installed node.js
