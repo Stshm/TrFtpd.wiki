@@ -32,6 +32,7 @@ Built in admin user/password is [admin/admin] Built in guest user/password is [g
 
 Note:
 * In default configuration, path is specified  relatively. 
+* In windows if specified absolute path, it dose not work surely.
 * Default directory layout is below.
      
         (root)/ -------------- program root directory
